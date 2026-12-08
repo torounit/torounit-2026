@@ -336,7 +336,7 @@
 				}
 			},
 			"heading": {
-				"css": "line-height: round(up, calc( 1em * 1.75 ), calc( 1rem / 4 ) );"
+				"css": "line-height: round(up, calc( 1em * 1.75 ), calc( 1rem / 4 ) ); word-break: auto-phrase;"
 			},
 			"link": {
 				"color": {
