@@ -244,6 +244,9 @@
 					"fontWeight": "200"
 				}
 			},
+			"core/search": {
+				"css": "& .wp-block-search__input { padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30); } & .wp-block-search__button { margin-left: var(--wp--preset--spacing--20); } & .wp-block-search__button.has-icon { padding: var(--wp--preset--spacing--20); min-width: calc( 1rlh + var(--wp--preset--spacing--20) * 2 + 4px ); justify-content: center; align-items: center; } &.wp-block-search__searchfield-hidden .wp-block-search__button { margin-left: 0; padding: 0; min-width: 0; background: none; color: inherit; }"
+			},
 			"core/separator": {
 				"border": {
 					"width": "1px"
