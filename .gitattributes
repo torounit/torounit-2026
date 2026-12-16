@@ -6,7 +6,8 @@
 /.gitignore export-ignore
 /CLAUDE.md export-ignore
 /package.json export-ignore
-/package-lock.json export-ignore
+/pnpm-lock.yaml export-ignore
+/pnpm-workspace.yaml export-ignore
 /design.pen export-ignore
 /release-please-config.json export-ignore
 /.release-please-manifest.json export-ignore

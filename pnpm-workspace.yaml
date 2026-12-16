@@ -1,0 +1,3 @@
+allowBuilds:
+  # 同梱のプリビルトバイナリを使うため install スクリプト（読み込み確認と node-gyp フォールバック）は不要
+  fs-ext-extra-prebuilt: false

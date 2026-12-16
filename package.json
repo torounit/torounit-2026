@@ -6,5 +6,6 @@
 	},
 	"devDependencies": {
 		"@wp-playground/cli": "^3.1.58"
-	}
+	},
+	"packageManager": "pnpm@12.29.0"
 }
