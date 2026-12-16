@@ -31,7 +31,8 @@ torounit の個人サイト向け WordPress ブロックテーマ（FSE: フル�
 
 ## 開発上の注意
 
-- npm/composer/ビルドステップなし — ファイルを直接編集し WordPress 環境で確認する。
+- composer/ビルドステップなし — ファイルを直接編集し WordPress 環境で確認する。
+- パッケージマネージャーは pnpm（npm は使わない）。依存はローカル確認用の WordPress Playground CLI のみで、`pnpm install` → `pnpm start` で起動する。
 - テンプレート・パーツは Gutenberg ブロックコメント構文（`<!-- wp:block-name {...} /-->`）を使用する。
 - `.pen` ファイル（[design.pen](design.pen)）は Pencil デザインファイル — 読み書きには `pencil` MCP ツールを使用し、Read/Edit ツールは使わない。
 - `theme.json` のスペーシングは `calc()` と `var()` を組み合わせて記述する。新しいサイズを追加する際はフィボナッチスケールのパターンに従う。
