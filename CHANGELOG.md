@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.0](https://github.com/torounit/torounit-2026/compare/0.5.0...0.6.0) (2026-12-25)
+
+
+### Features
+
+* keep the header logo and title on one row on narrow viewports ([fc0cfb5](https://github.com/torounit/torounit-2026/commit/fc0cfb5b4af398f411c5120d8f89ccda319c1585))
+* keep the header logo and title on one row on narrow viewports ([0b3a370](https://github.com/torounit/torounit-2026/commit/0b3a370602ee354b00773064db0a1d37a9da0a0c))
+
 ## [0.5.0](https://github.com/torounit/torounit-2026/compare/0.4.0...0.5.0) (2026-12-08)
 
 
